@@ -1,0 +1,42 @@
+h1{
+
+    text-align: center;
+    margin-bottom: 0;
+}
+
+
+body{
+
+    background-color: beige;
+    
+}
+
+h3{
+    color: brown;
+   margin-left: 150px;
+   
+}
+
+
+
+p{
+    margin-left: 150px;
+}
+
+hr{
+    margin-left: 150px;
+    margin-right: 150px;
+    color: aqua;
+    border: 1px solid;
+    margin-top: 0;
+   
+}
+
+img{
+
+  display: block;
+ margin-left: auto;
+ margin-right: auto;
+
+}
+
